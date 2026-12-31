@@ -1,0 +1,178 @@
+{
+  "updatedAt": "2026-12-23T15:00:01.904252+07:00",
+  "badge": "MÙA 1 · ĐUA TOP SERVER",
+  "title": "BẢNG VÀNG ĐUA TOP MÁY CHỦ",
+  "subtitle": "Chọn máy chủ, chọn loại top và môn phái để xem Top 10",
+  "sects": [
+    "Thiếu Lâm",
+    "Minh Giáo",
+    "Cái Bang",
+    "Võ Đang",
+    "Nga My",
+    "Tinh Túc",
+    "Thiên Long",
+    "Thiên Sơn",
+    "Tiêu Dao"
+  ],
+  "servers": [
+    {
+      "id": "tlbbm-s1-vls",
+      "name": "Vô Lượng Sơn",
+      "tabs": {
+        "cap-do": {
+          "id": "cap-do",
+          "name": "🔥 Top Cấp Độ",
+          "unit": "Cấp",
+          "players": [
+            {
+              "rank": 1,
+              "name": "Hngdvvvv",
+              "sect": "Tiêu Dao",
+              "score": "Lv.89"
+            }
+          ]
+        },
+        "mon-phai": {
+          "id": "mon-phai",
+          "name": "🥋 Top Môn Phái",
+          "unit": "Cấp Môn Phái",
+          "bySect": {
+            "Thiếu Lâm": [],
+            "Minh Giáo": [],
+            "Cái Bang": [],
+            "Võ Đang": [],
+            "Nga My": [],
+            "Tinh Túc": [],
+            "Thiên Long": [],
+            "Thiên Sơn": [],
+            "Tiêu Dao": []
+          }
+        }
+      }
+    },
+    {
+      "id": "tlbbm-test",
+      "name": "Máy chủ Test",
+      "tabs": {
+        "cap-do": {
+          "id": "cap-do",
+          "name": "🔥 Top Cấp Độ",
+          "unit": "Cấp",
+          "players": [
+            {
+              "rank": 1,
+              "name": "CHPlayStore",
+              "sect": "Tinh Túc",
+              "score": "Lv.119"
+            },
+            {
+              "rank": 2,
+              "name": "HoNhatDao",
+              "sect": "Võ Đang",
+              "score": "Lv.119"
+            },
+            {
+              "rank": 3,
+              "name": "lonhnanh",
+              "sect": "Thiếu Lâm",
+              "score": "Lv.119"
+            },
+            {
+              "rank": 4,
+              "name": "abca",
+              "sect": "Minh Giáo",
+              "score": "Lv.119"
+            },
+            {
+              "rank": 5,
+              "name": "zTiêuDaoz",
+              "sect": "Thiên Sơn",
+              "score": "Lv.119"
+            },
+            {
+              "rank": 6,
+              "name": "zzTiểuNhợzz",
+              "sect": "Thiên Sơn",
+              "score": "Lv.119"
+            },
+            {
+              "rank": 7,
+              "name": "Bông",
+              "sect": "Thiên Sơn",
+              "score": "Lv.119"
+            },
+            {
+              "rank": 8,
+              "name": "ThiếuLâmo",
+              "sect": "Tinh Túc",
+              "score": "Lv.110"
+            },
+            {
+              "rank": 9,
+              "name": "ThaoMy",
+              "sect": "Tinh Túc",
+              "score": "Lv.106"
+            },
+            {
+              "rank": 10,
+              "name": "HAMY2",
+              "sect": "Cái Bang",
+              "score": "Lv.95"
+            }
+          ]
+        },
+        "mon-phai": {
+          "id": "mon-phai",
+          "name": "🥋 Top Môn Phái",
+          "unit": "Cấp Môn Phái",
+          "bySect": {
+            "Thiếu Lâm": [
+              {
+                "rank": 1,
+                "name": "lonhnanh",
+                "sect": "Thiếu Lâm",
+                "score": "Lv.119"
+              }
+            ],
+            "Minh Giáo": [],
+            "Cái Bang": [],
+            "Võ Đang": [],
+            "Nga My": [
+              {
+                "rank": 1,
+                "name": "MQuan",
+                "sect": "Nga My",
+                "score": "Lv.106"
+              }
+            ],
+            "Tinh Túc": [
+              {
+                "rank": 1,
+                "name": "CHPlayStore",
+                "sect": "Tinh Túc",
+                "score": "Lv.119"
+              }
+            ],
+            "Thiên Long": [
+              {
+                "rank": 1,
+                "name": "ThầnKhi",
+                "sect": "Thiên Long",
+                "score": "Lv.106"
+              }
+            ],
+            "Thiên Sơn": [
+              {
+                "rank": 1,
+                "name": "zTiêuDaoz",
+                "sect": "Thiên Sơn",
+                "score": "Lv.119"
+              }
+            ],
+            "Tiêu Dao": []
+          }
+        }
+      }
+    }
+  ]
+}
